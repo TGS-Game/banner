@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-12T13:31:15.987Z",
-  "ratesAt": "2026-12-12T13:26:15.000Z",
+  "fetchedAt": "2026-12-12T13:41:16.187Z",
+  "ratesAt": "2026-12-12T13:36:15.000Z",
   "yesterdayDate": "2026-12-11",
   "metals": {
     "XAU": {
@@ -9,14 +9,14 @@
       "changePercent": 0.0163042667188321
     },
     "XAG": {
-      "price": 43.8159246735,
-      "change": 0,
-      "changePercent": 0
+      "price": 43.823260056,
+      "change": 0.007335382500002652,
+      "changePercent": 0.016741361855679638
     },
     "XPT": {
-      "price": 1307.8997405912,
-      "change": 0,
-      "changePercent": 0
+      "price": 1306.7981863209,
+      "change": -1.1015542703000847,
+      "changePercent": -0.08422314311356599
     },
     "XPD": {
       "price": 931.0755496116,
